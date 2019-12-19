@@ -24,7 +24,7 @@
 
 ***
 ## **Screenshots**
-
+[App Screenshots](https://github.com/Abarna-abi/RemindMe/tree/master/RemindMe%20screenshots)
 
 ***
 ## **Disclaimer**
